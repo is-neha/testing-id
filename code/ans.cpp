@@ -18,9 +18,10 @@ int main()
     for (auto &student : students) {
         sum+= student.second;
     }
+  // ams
 
     cout << "sum " <<sum << endl;
- 
+ cout<<5<<endl;
 
     return 0;
 }
