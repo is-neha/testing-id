@@ -6,7 +6,7 @@ int main()
 
     unordered_map<string, int> students;
 
-    students["gaurav"] = 95;
+    students["gaurav"] = 59;
     students["pravesh"] = 88;
     students["nahi"] = 92;
      students["pallavi"] = 92;
