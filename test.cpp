@@ -14,7 +14,11 @@ int main()
     students["Rahul"] = 88;
     students["Priya"] = 92;
 
- 
+    int mx = INT_MIN;
+    for(auto it : students){
+        mx = max(mx, it.second);
+    }
+    cout << mx << endl;
 
     return 0;
 }
