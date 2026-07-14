@@ -13,7 +13,13 @@ int main()
      students["Anurag"] = 95;
     students["Rahul"] = 88;
     students["Priya"] = 92;
+  int sum = 0;
 
+    for (auto &student : students) {
+        sum+= student.second;
+    }
+
+    cout << "sum " <<sum << endl;
  
 
     return 0;
